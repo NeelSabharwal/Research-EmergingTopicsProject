@@ -63,4 +63,4 @@ outputs/    generated figures, tables and summary
 
 ## Authors
 
-Neel SABHARWAL, Pollux GRONIER, Saty VIARD LAROQUE, Eliott BEGHIN. Built with assistance from Claude Code and Codex.
+Neel SABHARWAL, Pollux GRONIER, Saty VIARD LAROQUE, Eliott BEGHIN.
