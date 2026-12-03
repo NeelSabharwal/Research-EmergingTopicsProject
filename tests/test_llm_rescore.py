@@ -7,8 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SUMMARY = json.loads((ROOT / "outputs/summary.json").read_text())
-VALIDATION = (ROOT / "docs/llm_validation.md").read_text()
-README = (ROOT / "README.md").read_text()
+VALIDATION = (ROOT / "docs/llm_validation.md").read_text(encoding="utf-8")
+README = (ROOT / "README.md").read_text(encoding="utf-8")
 
 
 def test_scoring_history_is_recorded_and_published():
@@ -91,6 +91,6 @@ def test_no_disputed_labels_means_no_sensitivity(tmp_path, monkeypatch):
     assert n["llm_n_disputed"] == 0
     assert n["llm_k_if_disputed_changed"] is None
     assert "disputed" not in report.findings_markdown(summary)
-    assert "disputed" not in (out / "llm_validation.md").read_text()
+    assert "disputed" not in (out / "llm_validation.md").read_text(encoding="utf-8")
     assert n["llm_has_disputed"] == 0
     assert summary["llm"]["disputed"] == {"n": 0, "k": None, "ci95": None}
