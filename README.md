@@ -2,8 +2,6 @@
 
 Course project for *Research & Emerging Topics*. **Role**: sustainability consultant advising EDF's board.
 
-The scientific report and presentation are submitted separately. This repository contains the code, data, documentation and reproducible analytical outputs.
-
 ## Research question
 
 A large share of the world's reactors are passing their 40-year design life. Is it better, in cost and in CO₂, to **extend** them by 20 years (long-term operation, LTO) or to **replace** them with new reactors? We compare three strategies per reactor over the same 2026–2060 horizon and the same energy delivered: **A** extend to 60, **B** replace now, **C** close. Emissions from whatever runs while a new reactor is built ("bridging emissions") are counted under several replacement mixes (gas, renewables + storage, EU grid under IEA STEPS/APS/NZE).
