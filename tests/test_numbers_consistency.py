@@ -15,7 +15,7 @@ COMMITTED = json.loads((ROOT / "outputs/summary.json").read_text())
 
 
 def test_committed_readme_findings_match_committed_summary():
-    text = README.read_text()
+    text = README.read_text(encoding="utf-8")
     start, end = "<!-- findings:start -->", "<!-- findings:end -->"
     assert start in text and end in text
     block = text.split(start)[1].split(end)[0]

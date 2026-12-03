@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-TEXT = (Path(__file__).resolve().parents[1] / "README.md").read_text().lower()
+TEXT = (Path(__file__).resolve().parents[1] / "README.md").read_text(encoding="utf-8").lower()
 
 
 def test_sections():
