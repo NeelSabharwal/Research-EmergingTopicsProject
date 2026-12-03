@@ -1,0 +1,9 @@
+title: Nuclear electricity costs set to decrease, study finds
+publisher: World Nuclear News (World Nuclear Association)
+url: https://world-nuclear-news.org/articles/nuclear-electricity-costs-set-to-decline,-study-fi
+accessed: 2026-12-02
+licence/terms: (c) World Nuclear Association; short verbatim excerpt for research use
+---
+Wednesday, 9 December 2020
+The levelised costs of electricity generation of low-carbon generation technologies are falling and are increasingly below the costs of conventional fossil fuel generation, according to a report by the OECD Nuclear Energy Agency and the International Energy Agency. The cost of electricity from new nuclear power plants remains stable, yet electricity from the long-term operation of existing plants constitutes the least cost option for low-carbon generation. Nuclear electricity is expected to have lower costs in the near future, the report says.
+Firstly, LTO remains one of the most cost-competitive options to generate low-carbon dispatchable electricity in many regions with a LCOE ranging between USD30 and USD50 per megawatt-hour. Secondly, thanks to the experience gained with recent first-of-a-kind projects, new nuclear can enter a phase of rapid learning in western OECD countries with near-term overnight costs reductions of 20% to 30% compared to today's levels. Thirdly, small modular reactors propose cost and risk reductions with factory built construction and higher affordability of the projects. Countries envisaging to pursue the nuclear option will benefit from the mobilisation of these three complementary solutions, it says.

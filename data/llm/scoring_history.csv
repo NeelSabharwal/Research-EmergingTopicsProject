@@ -1,0 +1,2 @@
+date,gold_commit,extractions,k,n,note
+2026-12-02,46bc767,qwen2.5:7b (15 records),34,51,"First scoring. Several end_date gold labels used end-of-operation years, not the prompt's programme/construction end; re-checked blind to the extractions in commit 2a337ab (Q4 option b)."

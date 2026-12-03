@@ -1,0 +1,2 @@
+doc_id,field,alternative_value,reason,question
+epr2_edf_2025,end_date,,"Source gives 2038 only as the first of six reactors' commissioning target; the prompt asks for the programme end and says null rather than derive. The project team reviewed this label and kept 2038 with the ambiguity disclosed; this alternative is reported as a sensitivity score.",Q5

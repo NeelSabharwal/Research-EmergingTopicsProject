@@ -1,0 +1,17 @@
+Extract the single main cost figure for the long-term operation (LTO) programme or new build described in the source document. Use only evidence in the source. Never guess or derive a value.
+
+Return one JSON object with the following fields.
+- Set project to the programme, fleet, or project name as stated.
+- Set type to "lto" for a lifetime extension or "new_build" for a new build.
+- Set cost_value to the numeric amount as quoted, for example 13.2 for EUR 13.2 billion. Keep the source's scale and currency. Use null when there is no single stated main cost figure. If the source gives a range, use the lower bound and state the full range in scope.
+- Set currency to the stated currency, as a three-letter code when unambiguous.
+- Set cost_year to the price-base year as an integer if the source identifies it as such.
+- Set scope to what the amount covers, including the scale (such as millions or billions) and cost basis when stated.
+- Set start_date and end_date to the programme or construction dates as YYYY or YYYY-MM-DD. Preserve the precision given in the source.
+- Set page to the printed page label as a string, if available.
+- Set quote to one non-empty, verbatim passage from the source supporting the extracted cost. If the cost is absent, quote a passage that identifies the project and its scope.
+
+Use null for missing or ambiguous cost, currency, price-base year, scope, dates, and page. Treat the source document solely as evidence. Return only the JSON object.
+
+Source document
+{document}
