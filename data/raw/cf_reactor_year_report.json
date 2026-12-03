@@ -1,0 +1,604 @@
+{
+  "match_rate": 1.0,
+  "matched_reactors": 107,
+  "total_reactors": 107,
+  "unmatched": [],
+  "matched_reactor_years": 2305,
+  "total_reactor_years": 2305,
+  "capacity_basis_counts": {
+    "legacy_capacity": 832,
+    "net_capacity": 212,
+    "summer_capacity": 1261
+  },
+  "capacity_provenance_counts": {
+    "same_year": 2188,
+    "carried_forward": 117
+  },
+  "capacity_carry_forward": [
+    {
+      "reactor": "Arkansas Nuclear One 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Arkansas Nuclear One 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Beaver Valley 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Beaver Valley 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Braidwood Generation Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Braidwood Generation Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Browns Ferry 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Browns Ferry 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Browns Ferry 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Brunswick 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Brunswick 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Byron Generating Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Byron Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Callaway 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Calvert Cliffs Nuclear Power Plant 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Calvert Cliffs Nuclear Power Plant 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Catawba 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Catawba 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Clinton Power Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Columbia Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Comanche Peak 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Comanche Peak 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Cooper 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Crystal River 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Davis Besse 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Diablo Canyon 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Diablo Canyon 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Donald C Cook 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Donald C Cook 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Dresden Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Dresden Generating Station 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Duane Arnold Energy Center 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Edwin I Hatch 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Edwin I Hatch 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Fermi 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Fort Calhoun 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Grand Gulf 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "H B Robinson 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Harris 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Indian Point 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Indian Point 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "James A Fitzpatrick 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Joseph M Farley 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Joseph M Farley 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Kewaunee 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "LaSalle Generating Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "LaSalle Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Limerick 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Limerick 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "McGuire 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "McGuire 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Millstone 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Millstone 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Monticello 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Nine Mile Point Nuclear Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Nine Mile Point Nuclear Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "North Anna 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "North Anna 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Oconee 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Oconee 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Oconee 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Oyster Creek 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "PPL Susquehanna 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "PPL Susquehanna 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "PSEG Hope Creek Generating Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "PSEG Salem Generating Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "PSEG Salem Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Palisades 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Palo Verde 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Palo Verde 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Palo Verde 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Peach Bottom 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Peach Bottom 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Perry 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Pilgrim Nuclear Power Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Point Beach Nuclear Plant 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Point Beach Nuclear Plant 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Prairie Island 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Prairie Island 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Quad Cities Generating Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Quad Cities Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "R E Ginna Nuclear Power Plant 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "River Bend 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "San Onofre Nuclear Generating Station 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "San Onofre Nuclear Generating Station 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Seabrook 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Sequoyah 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Sequoyah 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "South Texas Project 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "South Texas Project 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "St Lucie 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "St Lucie 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Surry 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Surry 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Three Mile Island 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Turkey Point 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Turkey Point 4",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "V C Summer 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Vermont Yankee 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Vogtle 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Vogtle 2",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Waterford 3",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Watts Bar Nuclear Plant 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Wolf Creek Generating Station 1",
+      "year": 2012,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Crystal River 3",
+      "year": 2013,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Kewaunee 1",
+      "year": 2013,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "San Onofre Nuclear Generating Station 2",
+      "year": 2013,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "San Onofre Nuclear Generating Station 3",
+      "year": 2013,
+      "capacity_year": 2011
+    },
+    {
+      "reactor": "Vermont Yankee 1",
+      "year": 2014,
+      "capacity_year": 2013
+    },
+    {
+      "reactor": "Fort Calhoun 1",
+      "year": 2016,
+      "capacity_year": 2015
+    },
+    {
+      "reactor": "Oyster Creek 1",
+      "year": 2018,
+      "capacity_year": 2017
+    },
+    {
+      "reactor": "Pilgrim Nuclear Power Station 1",
+      "year": 2019,
+      "capacity_year": 2018
+    },
+    {
+      "reactor": "Three Mile Island 1",
+      "year": 2019,
+      "capacity_year": 2018
+    },
+    {
+      "reactor": "Duane Arnold Energy Center 1",
+      "year": 2020,
+      "capacity_year": 2019
+    },
+    {
+      "reactor": "Indian Point 2",
+      "year": 2020,
+      "capacity_year": 2019
+    },
+    {
+      "reactor": "Indian Point 3",
+      "year": 2021,
+      "capacity_year": 2020
+    },
+    {
+      "reactor": "Palisades 1",
+      "year": 2022,
+      "capacity_year": 2021
+    }
+  ]
+}
