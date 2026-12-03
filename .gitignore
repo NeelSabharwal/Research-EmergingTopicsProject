@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+.pixi/
+
+# Secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# Generated outputs (reproduced by `python main.py`)
+outputs/figures/*
+outputs/tables/*
+outputs/quick/
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+
+# Logs
+*.log
+
+# Course material that is not openly licensed
+*.lecture.pdf
+lectures/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+outputs/llm_validation.md
