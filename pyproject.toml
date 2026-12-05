@@ -17,3 +17,7 @@ select = ["E", "F", "W", "I", "B", "UP"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["main", "src", "tests"]
+
+[tool.ruff.lint.per-file-ignores]
+# Course lab notebooks keep the given cell layout (imports added mid-notebook, long print lines).
+"lab5/*.ipynb" = ["E402", "E501", "I001"]
